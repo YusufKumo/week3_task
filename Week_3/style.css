@@ -1,0 +1,7 @@
+body {background-color: lightgreen;}
+h1 {display: block; text-align: center; font-weight: bold; 
+    font-size: 35px; background-size: 20px; background-color: aquamarine; color: blue; font-style: inherit;}
+p {text-align: center; font-family: cursive; background-color: brown;}
+img {border: 5px solid blue; display: block; margin: auto; width: 170px; height: 160px}
+li {font-style: oblique; padding: 10px;}
+a {background-color: violet; border-radius: 4px;}
